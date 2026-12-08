@@ -124,7 +124,7 @@ for r in ranked:
         continue
     st.caption(
         f"{row_label(r)}: {r.get('tag')} on {r.get('axis')} is a lease commitment, "
-        f"not a purchase obligation. members summed: prior "
+        f"not a purchase obligation. members used: prior "
         f"{' + '.join(r.get('prior_members') or []) or 'none'}; current "
         f"{' + '.join(r.get('current_members') or []) or 'none'}."
     )
@@ -248,7 +248,7 @@ else:
             )
 
 st.caption(
-    "v0.1 ships one MSFT fixture report. the committed view reads "
+    "The committed MSFT reports and their filing dates are in "
     "`reports/*.jsonl`; the interactive view above drives the real engine in "
     "`earnings_pillar_diff/model.py`. repo: github.com/AthenaTheOwl/earnings-pillar-diff"
 )

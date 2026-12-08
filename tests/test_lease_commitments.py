@@ -231,7 +231,7 @@ def test_committed_report_lease_row_matches_the_filings() -> None:
 
 
 def test_show_names_the_lease_row_a_lease_commitment(capsys) -> None:
-    assert main(["show"]) == 0
+    assert main(["show", "--report", str(ROOT / "reports" / "MSFT-2025Q4.jsonl")]) == 0
     out = capsys.readouterr().out
     table = [line for line in out.splitlines() if line.startswith(LEASE_COMMITMENT_LABEL)]
     assert table and "-20.8%" in table[0] and "USD 117,000M" in table[0]

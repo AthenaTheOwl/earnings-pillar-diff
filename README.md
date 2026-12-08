@@ -1,6 +1,8 @@
 # earnings-pillar-diff
 
-MSFT spent 44,477M on property and equipment in fiscal 2024 and 64,551M in fiscal
+Microsoft’s FY2027 first-quarter 10-Q put signed leases yet to start at $364.6 billion, up $35.5 billion since June. Cash spent on property and equipment rose 10.0% across the same two quarters. The [December 8 catch-up memo](earnings_diff/MSFT-2027Q1.md) keeps the demand call at HOLD and gives both readings that would reverse it.
+
+In the historical FY2025 comparison, MSFT spent 44,477M on property and equipment in fiscal 2024 and 64,551M in fiscal
 2025, a 45% jump, while its leases not yet commenced, primarily for datacenters,
 fell 20.8%, from 117,000M to 92,700M. Two numbers in a 10-K, each against the prior
 fiscal year, that decide whether a thesis pillar holds. This repo finds them and
@@ -19,7 +21,7 @@ lease commitments, off-balance-sheet financing. The disclosure is public the mom
 it files. The work is diffing it against last quarter before the move is priced in,
 and saying which conviction it confirms or breaks.
 
-earnings-pillar-diff runs a fixed pipeline within 24 hours of a print. Pull the new
+The target is a memo within 24 hours of a print. The December 8 catch-up memo records its review date separately from the filing date. Pull the new
 10-Q from EDGAR, diff the structured line items against the prior quarter, map each
 material delta onto a named pillar in [thesis-pillar-tracker](https://github.com/AthenaTheOwl/thesis-pillar-tracker),
 and emit `earnings_diff/<ticker>-<quarter>.md` with the deltas, the pillar tags, an
@@ -34,7 +36,8 @@ later isn't a call.
 One command, no setup. It reads the committed report and ranks the deltas:
 
 ```bash
-uv run epd show
+uv run epd show  # latest committed filing
+uv run epd show --report reports/MSFT-2025Q4.jsonl  # reproduce the corrected historical example below
 # earnings-pillar-diff - MSFT 2025Q4 10-K line-item deltas
 # 2 delta(s) vs prior fiscal year, ranked by absolute change. action: HOLD ...
 ```
@@ -133,7 +136,7 @@ lease axis are left out.
 ## Status
 
 v0.1 data-report repo: schema validation, voice linting, pillar-reference checks, a
-Python CLI, tests, product docs, and one checked-in MSFT report. The sample under
+Python CLI, tests, product docs, and two checked-in MSFT reports. The sample under
 `earnings_diff/MSFT-2025Q4.md` and `reports/MSFT-2025Q4.jsonl` is hand-entered — it
 exercises the schema, voice, and pillar gates. Its lease row was corrected on
 2026-10-20 and is now checked against `epd extract` output on the filing excerpts.

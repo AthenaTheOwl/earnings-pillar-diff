@@ -20,7 +20,7 @@ def test_parse_usd_handles_signed_million_strings() -> None:
 
 
 def test_show_prints_ranked_committed_report(capsys) -> None:
-    code = main(["show"])
+    code = main(["show", "--report", str(ROOT / "reports" / "MSFT-2025Q4.jsonl")])
     assert code == 0
     out = capsys.readouterr().out
     # header line names the ticker/quarter of the committed report

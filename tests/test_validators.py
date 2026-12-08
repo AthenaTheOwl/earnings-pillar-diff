@@ -20,7 +20,7 @@ def run_script(*args: str) -> subprocess.CompletedProcess[str]:
 def test_sample_memo_schema_validates() -> None:
     result = run_script("scripts/validate_memo_schema.py")
     assert result.returncode == 0, result.stdout + result.stderr
-    assert "OK: 1 memo validated." in result.stdout
+    assert "OK: 2 memo validated." in result.stdout
 
 
 def test_voice_lint_accepts_sample_memo() -> None:
@@ -35,4 +35,4 @@ def test_pillar_checker_accepts_active_fixture_pillar() -> None:
         "tests/fixtures/pillar_repo",
     )
     assert result.returncode == 0, result.stdout + result.stderr
-    assert "OK: 1 pillar reference checked." in result.stdout
+    assert "OK: 2 pillar reference checked." in result.stdout

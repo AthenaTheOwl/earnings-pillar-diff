@@ -357,7 +357,7 @@ def command_show(args: argparse.Namespace) -> int:
         print(
             f"\n{row_label(row)}: {row.get('tag')} on {row.get('axis')}, reported as a "
             "lease commitment, not a purchase obligation. "
-            f"members summed: prior {' + '.join(row.get('prior_members') or []) or 'none'}; "
+            f"members used: prior {' + '.join(row.get('prior_members') or []) or 'none'}; "
             f"current {' + '.join(row.get('current_members') or []) or 'none'}."
         )
         first = row.get("as_first_reported")
