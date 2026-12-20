@@ -1,5 +1,7 @@
 # earnings-pillar-diff
 
+Oracle’s December 15 filing shows two demand signals moving in opposite directions. Leases yet to start fell $25 billion. Cash capex rose 8.2% from the August quarter after subtracting the first quarter from the reported six-month total. The default report opens the comparison. [Oracle Q2 memo](earnings_diff/ORCL-2027Q2.md)
+
 Microsoft’s FY2027 first-quarter 10-Q put signed leases yet to start at $364.6 billion, up $35.5 billion since June. Cash spent on property and equipment rose 10.0% across the same two quarters. The [December 8 catch-up memo](earnings_diff/MSFT-2027Q1.md) keeps the demand call at HOLD and gives both readings that would reverse it.
 
 In the historical FY2025 comparison, MSFT spent 44,477M on property and equipment in fiscal 2024 and 64,551M in fiscal

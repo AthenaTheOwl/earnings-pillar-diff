@@ -271,8 +271,11 @@ def reported_as(row: dict[str, Any]) -> str:
 
 
 def latest_report(reports_dir: Path = REPORTS) -> Path | None:
-    files = sorted(reports_dir.glob("*.jsonl"))
-    return files[-1] if files else None
+    return max(
+        reports_dir.glob("*.jsonl"),
+        key=lambda path: (read_report(path)[0].get("filing_date") or "", path.name),
+        default=None,
+    )
 
 
 def read_report(path: Path) -> tuple[dict[str, Any], list[dict[str, Any]]]:

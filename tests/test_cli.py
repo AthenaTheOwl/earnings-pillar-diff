@@ -19,6 +19,14 @@ def test_parse_usd_handles_signed_million_strings() -> None:
     assert parse_usd("") == 0.0
 
 
+def test_latest_report_orders_by_filing_date_across_tickers(tmp_path) -> None:
+    from earnings_pillar_diff.cli import latest_report
+
+    for name, date in [("ORCL-2027Q2", "2026-12-15"), ("GOOG-2026Q4", "2027-02-02")]:
+        (tmp_path / f"{name}.jsonl").write_text(json.dumps({"type": "report", "filing_date": date}))
+    assert latest_report(tmp_path).name == "GOOG-2026Q4.jsonl"
+
+
 def test_show_prints_ranked_committed_report(capsys) -> None:
     code = main(["show", "--report", str(ROOT / "reports" / "MSFT-2025Q4.jsonl")])
     assert code == 0

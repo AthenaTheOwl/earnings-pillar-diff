@@ -57,7 +57,7 @@ def line_item_label(tag: str, axis: str | None = None) -> str:
     axis keeps its concept name, marked as summed over lease classes.
     """
     local = str(tag).split(":", 1)[-1]
-    if is_lease_commitment(tag, axis):
+    if tag == "orcl:LesseeOperatingLeaseLeaseNotYetCommencedLeaseCommitments" or is_lease_commitment(tag, axis):
         return LEASE_COMMITMENT_LABEL
     if is_lease_axis(axis):
         return f"{local} (lease classes)"

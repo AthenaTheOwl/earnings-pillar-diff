@@ -16,6 +16,7 @@ from pathlib import Path
 
 import streamlit as st
 
+from earnings_pillar_diff.cli import latest_report
 from earnings_pillar_diff.scoring import comparison_basis, filing_form
 from earnings_pillar_diff.xbrl import is_lease_commitment, line_item_label
 
@@ -75,7 +76,8 @@ if not files:
     st.stop()
 
 labels = {f.stem: f for f in files}
-choice = st.selectbox("report", list(labels.keys()), index=len(labels) - 1)
+latest = latest_report(REPORTS)
+choice = st.selectbox("report", list(labels.keys()), index=files.index(latest))
 header, deltas = load_report(labels[choice])
 
 if not deltas:
@@ -248,7 +250,7 @@ else:
             )
 
 st.caption(
-    "The committed MSFT reports and their filing dates are in "
+    "The committed filing reports and their dates are in "
     "`reports/*.jsonl`; the interactive view above drives the real engine in "
     "`earnings_pillar_diff/model.py`. repo: github.com/AthenaTheOwl/earnings-pillar-diff"
 )
