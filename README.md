@@ -17,7 +17,7 @@ as written; the correction is in [corrections/MSFT-2025Q4.md](corrections/MSFT-2
 
 ## What it does
 
-Five hyperscaler prints a quarter — MSFT, GOOG, AMZN, META, ORCL — and each one
+Five hyperscaler prints a quarter (MSFT, GOOG, AMZN, META, ORCL), and each one
 buries the interesting line items in a structured 10-Q: capex, purchase obligations,
 lease commitments, off-balance-sheet financing. The disclosure is public the moment
 it files. The work is diffing it against last quarter before the move is priced in,
@@ -90,7 +90,7 @@ The tests pin this to verbatim excerpts of the four filings in
 
 ## Live demo
 
-A root `streamlit_app.py` renders the same result as a page — the ranked delta
+A root `streamlit_app.py` renders the same result as a page: the ranked delta
 table, the pillar effects, the action and its revert threshold. It reads the
 committed `reports/*.jsonl` directly. No network, no secrets.
 
@@ -139,7 +139,7 @@ lease axis are left out.
 
 v0.1 data-report repo: schema validation, voice linting, pillar-reference checks, a
 Python CLI, tests, product docs, and two checked-in MSFT reports. The sample under
-`earnings_diff/MSFT-2025Q4.md` and `reports/MSFT-2025Q4.jsonl` is hand-entered — it
+`earnings_diff/MSFT-2025Q4.md` and `reports/MSFT-2025Q4.jsonl` is hand-entered. It
 exercises the schema, voice, and pillar gates. Its lease row was corrected on
 2026-10-20 and is now checked against `epd extract` output on the filing excerpts.
 Its 90-day outcome is graded in `outcome/MSFT-2025Q4.md`: the HOLD held.

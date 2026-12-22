@@ -9,18 +9,18 @@ hand-written sample memo. No EDGAR fetcher yet.
 
 ## Files changed
 
-- `schemas/memo.schema.json` (new) — JSON Schema for the memo
+- `schemas/memo.schema.json` (new): JSON Schema for the memo
   frontmatter. Required fields per R-EPD-002. Action enum per R-EPD-003.
-- `scripts/validate_memo_schema.py` (new) — walks `earnings_diff/`,
+- `scripts/validate_memo_schema.py` (new): walks `earnings_diff/`,
   parses frontmatter, validates against the schema, asserts every
   material delta has an anchor.
-- `scripts/voice_lint.py` (new) — copied from sports-prediction-os.
-- `scripts/check_pillar_references.py` (new) — argparse-driven; takes
+- `scripts/voice_lint.py` (new): copied from sports-prediction-os.
+- `scripts/check_pillar_references.py` (new): argparse-driven; takes
   `--pillar-repo` path; emits a non-zero exit code if any referenced
   pillar is absent or not `active`.
-- `earnings_diff/MSFT-2025Q4.md` (new) — hand-written sample memo with
+- `earnings_diff/MSFT-2025Q4.md` (new): hand-written sample memo with
   a placeholder pillar set referenced via README disclaimer.
-- `Makefile` (new) — `make validate` chains the three scripts.
+- `Makefile` (new): `make validate` chains the three scripts.
 - `README.md` already exists in the scaffold; add a "Sample memo"
   pointer to the new file.
 

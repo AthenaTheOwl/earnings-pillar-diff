@@ -1,6 +1,6 @@
-# Tasks — 0001 Foundation
+# Tasks: 0001 Foundation
 
-## PR 1 — Schema + voice gate
+## PR 1: Schema + voice gate
 
 - [ ] Add `schemas/memo.schema.json` for the YAML frontmatter
 - [ ] Add `scripts/validate_memo_schema.py`
@@ -10,7 +10,7 @@
 - [ ] Add one hand-written sample memo at `earnings_diff/MSFT-2025Q4.md`
 - [ ] Confirm `make validate` passes
 
-## PR 2 — MSFT fetch + diff
+## PR 2: MSFT fetch + diff
 
 - [ ] Add `pyproject.toml` with `epd` console script
 - [ ] Implement `epd fetch --ticker MSFT --quarter QUARTER`
@@ -19,7 +19,7 @@
 - [ ] Add pytest cases asserting expected line-item deltas
 - [ ] Wire `make test` to run pytest + validate
 
-## PR 3 — memo subcommand
+## PR 3: memo subcommand
 
 - [ ] Implement `epd memo` with interactive pillar-mapping prompt
 - [ ] Render the memo template per design.md

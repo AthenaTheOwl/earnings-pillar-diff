@@ -1,4 +1,4 @@
-# Acceptance — 0001 Foundation
+# Acceptance: 0001 Foundation
 
 ## What v0 done means
 
@@ -27,12 +27,12 @@ Expected: zero exit codes; cached XBRL and delta JSON appear under
 
 ## Gates to pass
 
-- `python scripts/voice_lint.py earnings_diff/` — no banned terms.
-- `python scripts/validate_memo_schema.py` — every memo file's
+- `python scripts/voice_lint.py earnings_diff/`: no banned terms.
+- `python scripts/validate_memo_schema.py`: every memo file's
   frontmatter validates.
-- `python scripts/check_pillar_references.py --pillar-repo PATH` — every
+- `python scripts/check_pillar_references.py --pillar-repo PATH`: every
   pillar ID referenced exists as active.
-- `uv run pytest` — fetch and diff cases pass.
+- `uv run pytest`: fetch and diff cases pass.
 
 ## Out of scope for acceptance
 
