@@ -1,4 +1,4 @@
-# AGENTS.md — earnings-pillar-diff
+# AGENTS.md: earnings-pillar-diff
 
 Operating contract for AI agents working in this repo.
 
