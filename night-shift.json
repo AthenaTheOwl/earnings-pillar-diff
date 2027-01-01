@@ -1,0 +1,51 @@
+{
+  "id": "earnings-pillar-diff",
+  "kind": "social",
+  "file": "night-shift.png",
+  "origin": "made",
+  "tool": "Blender Cycles / Pillow",
+  "version": "5.3.1 / 13.0.0",
+  "script": "packages/night-shift/social.py",
+  "seed": 1731,
+  "upstream_url": null,
+  "licence": "CC BY 4.0",
+  "checked_on": "2027-01-01",
+  "sha256": "68b1ff5dbf2cc7971bff79c7d6c0d67fd45a89ae0b00f4f5795f60ed62433683",
+  "bytes": 286435,
+  "derived_from": [
+    {
+      "path": "packages/night-shift/tokens.css",
+      "sha256": "0b33eff49701d6b51412958323cb3548f4d5ee441413c6591c744d084f136053"
+    },
+    {
+      "path": "packages/night-shift/social.py",
+      "sha256": "71e30e7d275fed6d089b266a06e6e8ec439032078d442e814fe0fcce7180c5ae"
+    },
+    {
+      "path": "packages/night-shift/cards.mjs",
+      "sha256": "d0ac2f516f8a1c4c86f2ec071895d16681d9eeb07b7b717df7223006635fe715"
+    },
+    {
+      "path": "public/play/extra-50/media/clock.webp",
+      "sha256": "be83020fce1112c44e31a34d4862a2bec2c5c358da9494d2074e8394301a4d33"
+    },
+    {
+      "path": "scripts/play/extra-50/faces/BarlowSemiCondensed-Bold.ttf",
+      "sha256": "5bd6757e459a110da81b44532f0f43058e2dab2401688abca84f2fdbde193cbb"
+    }
+  ],
+  "card": {
+    "name": "earnings-pillar-diff",
+    "role": "Inspector",
+    "claim": "Microsoft\u2019s lease commitments fell $24.3 billion in fiscal 2025. Comparing just finance leases against the next year\u2019s total hides $8.6 billion of the fall.",
+    "source": "https://github.com/AthenaTheOwl/earnings-pillar-diff/blob/49b535ae8ca2dade83ad5e9d4f89d0463c7a2c61/README.md#L55-L61",
+    "link": "Read the correction",
+    "scene": "clock",
+    "lines": [
+      "Which leases",
+      "count?"
+    ],
+    "playable": false,
+    "map": "https://athena-site-six.vercel.app/labs/?q=earnings-pillar-diff"
+  }
+}
