@@ -1,5 +1,13 @@
 # earnings-pillar-diff
 
+<!-- night-shift -->
+[![Inspector. Which leases count?](night-shift.png)](https://athena-site-six.vercel.app/labs/?q=earnings-pillar-diff)
+
+Microsoft’s lease commitments fell $24.3 billion in fiscal 2025. Comparing just finance leases against the next year’s total hides $8.6 billion of the fall. [Read the correction](https://github.com/AthenaTheOwl/earnings-pillar-diff/blob/49b535ae8ca2dade83ad5e9d4f89d0463c7a2c61/README.md#L55-L61) · [Project map](https://athena-site-six.vercel.app/labs/?q=earnings-pillar-diff)
+
+<sub>Night Shift by Vignesh Gopalakrishnan · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Barlow Semi Condensed](https://github.com/google/fonts/tree/main/ofl/barlowsemicondensed) (OFL 1.1) · [Credits](night-shift.json)</sub>
+<!-- /night-shift -->
+
 Oracle’s December 15 filing shows two demand signals moving in opposite directions. Leases yet to start fell $25 billion. Cash capex rose 8.2% from the August quarter after subtracting the first quarter from the reported six-month total. The default report opens the comparison. [Oracle Q2 memo](earnings_diff/ORCL-2027Q2.md)
 
 Microsoft’s FY2027 first-quarter 10-Q put signed leases yet to start at $364.6 billion, up $35.5 billion since June. Cash spent on property and equipment rose 10.0% across the same two quarters. The [December 8 catch-up memo](earnings_diff/MSFT-2027Q1.md) keeps the demand call at HOLD and gives both readings that would reverse it.
